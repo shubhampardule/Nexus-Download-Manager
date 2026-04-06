@@ -1,0 +1,30 @@
+[project]
+name = "download-nexus"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.111",
+  "httpx",
+  "uvicorn[standard]",
+  "aiohttp",
+  "yt-dlp",
+  "sqlalchemy[asyncio]",
+  "aiosqlite",
+  "apscheduler",
+  "typer",
+  "rich",
+  "textual",
+  "pydantic>=2",
+  "tomli; python_version < '3.11'",
+  "python-multipart",
+]
+
+[project.scripts]
+nexus = "nexus.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nexus*"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

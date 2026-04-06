@@ -1,0 +1,23 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+api_key = ""             # Optional: set to require X-API-Key for HTTP and api_key for /ws
+
+[aria2]
+host = "localhost"
+port = 6800
+rpc_secret = ""           # Set if you secured aria2 with --rpc-secret
+
+[download]
+default_dir = "~/Downloads/IDM"
+max_concurrent = 5
+
+[scheduler]
+timezone = "Asia/Kolkata"
+
+[intelligence]
+auto_organize = true
+media_folder = "~/Downloads/IDM/media"
+docs_folder = "~/Downloads/IDM/docs"
+archive_folder = "~/Downloads/IDM/archive"
+other_folder = "~/Downloads/IDM/other"
