@@ -498,6 +498,6 @@ Contributions are welcome.
 
 ## License
 
-No license file is currently included in this repository.
+This project is licensed under the **MIT License**.
 
-If you plan a public release, add a `LICENSE` file (for example MIT, Apache-2.0, or GPL) so usage terms are explicit.
+See [`LICENSE`](./LICENSE) for the full text.
